@@ -77,8 +77,9 @@ And **at least one** of:
 | ------------------------- | ---------------------- | ---------------------------- |
 | `--sim4life PATH`         | _(auto-detected)_      | Sim4Life installation directory (if omitted, compatible versions are searched) |
 | `--atlas NAME`            | _(none)_               | Brain atlas to register (e.g. `ICBM_152`) |
-| `--no-electrodes`        | off                     | Skip electrode placement |
-| `--electrodes-only`      | off                     | Replace the EEG electrodes in the existing workspace model without regenerating it or running the atlas/DTI stages |
+| `--eeg-system SYSTEM`     | `Core`                 | EEG System to be used: `Core`, `FullSuperior`, `InferiorTemporal`, `FullSuperiorInferiorTemporal`, `EGI128` |
+| `--no-electrodes`         | off                    | Skip electrode placement |
+| `--electrodes-only`       | off                    | Replace the EEG electrodes in the existing workspace model without regenerating it or running the atlas/DTI stages |
 
 
 **DTI**
